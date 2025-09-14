@@ -1,0 +1,22 @@
+[
+  {
+    "rank": 1,
+    "target_modules": [
+      "c_attn"
+    ],
+    "config_name": "attention_only",
+    "best_val_accuracy": 0.9277522935779816,
+    "final_val_accuracy": 0.9254587155963303,
+    "train_losses": [
+      0.4511194457760746,
+      0.3024864183179055
+    ],
+    "val_accuracies": [
+      0.9277522935779816,
+      0.9254587155963303
+    ],
+    "trainable_params": 100352,
+    "total_params": 354925568,
+    "trainable_percentage": 0.02827409717634093
+  }
+]

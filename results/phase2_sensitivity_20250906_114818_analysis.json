@@ -1,0 +1,477 @@
+{
+  "summary_stats": {
+    "total_configs": 16,
+    "successful_configs": 16,
+    "failed_configs": 0,
+    "best_config": {
+      "rank": 4,
+      "target_modules": [
+        "c_attn",
+        "c_proj",
+        "c_fc"
+      ],
+      "config_name": "both",
+      "best_val_accuracy": 0.9403669724770642,
+      "final_val_accuracy": 0.9403669724770642,
+      "train_losses": [
+        0.46537535528181845,
+        0.34903341807668503
+      ],
+      "val_accuracies": [
+        0.9277522935779816,
+        0.9403669724770642
+      ],
+      "trainable_params": 1574912,
+      "total_params": 356400128,
+      "trainable_percentage": 0.44189434185612864,
+      "batch_size_used": 4,
+      "failed": false
+    },
+    "worst_config": {
+      "rank": 4,
+      "target_modules": [
+        "c_attn"
+      ],
+      "config_name": "attention_only",
+      "best_val_accuracy": 0.9197247706422018,
+      "final_val_accuracy": 0.9197247706422018,
+      "train_losses": [
+        0.37772179960718955,
+        0.2960092046651232
+      ],
+      "val_accuracies": [
+        0.9185779816513762,
+        0.9197247706422018
+      ],
+      "trainable_params": 395264,
+      "total_params": 355220480,
+      "trainable_percentage": 0.11127286354660632,
+      "batch_size_used": 8,
+      "failed": false
+    },
+    "performance_range": 0.020642201834862428,
+    "mean_accuracy": 0.9318377293577982,
+    "std_accuracy": 0.0058769439367916745
+  },
+  "all_results": [
+    {
+      "rank": 1,
+      "target_modules": [
+        "c_attn"
+      ],
+      "config_name": "attention_only",
+      "best_val_accuracy": 0.9277522935779816,
+      "final_val_accuracy": 0.9231651376146789,
+      "train_losses": [
+        0.368579922423367,
+        0.28931482305483874
+      ],
+      "val_accuracies": [
+        0.9277522935779816,
+        0.9231651376146789
+      ],
+      "trainable_params": 100352,
+      "total_params": 354925568,
+      "trainable_percentage": 0.02827409717634093,
+      "batch_size_used": 8,
+      "failed": false
+    },
+    {
+      "rank": 1,
+      "target_modules": [
+        "c_proj",
+        "c_fc"
+      ],
+      "config_name": "ffn_only",
+      "best_val_accuracy": 0.930045871559633,
+      "final_val_accuracy": 0.930045871559633,
+      "train_losses": [
+        0.5082462626760488,
+        0.3751679657491487
+      ],
+      "val_accuracies": [
+        0.926605504587156,
+        0.930045871559633
+      ],
+      "trainable_params": 296960,
+      "total_params": 355122176,
+      "trainable_percentage": 0.08362192509205621,
+      "batch_size_used": 4,
+      "failed": false
+    },
+    {
+      "rank": 1,
+      "target_modules": [
+        "c_attn",
+        "c_proj",
+        "c_fc"
+      ],
+      "config_name": "both",
+      "best_val_accuracy": 0.9369266055045872,
+      "final_val_accuracy": 0.9369266055045872,
+      "train_losses": [
+        0.5316051438355295,
+        0.3372298205887501
+      ],
+      "val_accuracies": [
+        0.9346330275229358,
+        0.9369266055045872
+      ],
+      "trainable_params": 395264,
+      "total_params": 355220480,
+      "trainable_percentage": 0.11127286354660632,
+      "batch_size_used": 4,
+      "failed": false
+    },
+    {
+      "rank": 2,
+      "target_modules": [
+        "c_attn"
+      ],
+      "config_name": "attention_only",
+      "best_val_accuracy": 0.9277522935779816,
+      "final_val_accuracy": 0.9254587155963303,
+      "train_losses": [
+        0.4342310174072423,
+        0.28624839883448044
+      ],
+      "val_accuracies": [
+        0.9277522935779816,
+        0.9254587155963303
+      ],
+      "trainable_params": 198656,
+      "total_params": 355023872,
+      "trainable_percentage": 0.05595567387648794,
+      "batch_size_used": 8,
+      "failed": false
+    },
+    {
+      "rank": 2,
+      "target_modules": [
+        "c_proj",
+        "c_fc"
+      ],
+      "config_name": "ffn_only",
+      "best_val_accuracy": 0.9357798165137615,
+      "final_val_accuracy": 0.9357798165137615,
+      "train_losses": [
+        0.4517783619921654,
+        0.3098194006928597
+      ],
+      "val_accuracies": [
+        0.9323394495412844,
+        0.9357798165137615
+      ],
+      "trainable_params": 591872,
+      "total_params": 355417088,
+      "trainable_percentage": 0.16652885299651096,
+      "batch_size_used": 4,
+      "failed": false
+    },
+    {
+      "rank": 2,
+      "target_modules": [
+        "c_attn",
+        "c_proj",
+        "c_fc"
+      ],
+      "config_name": "both",
+      "best_val_accuracy": 0.9369266055045872,
+      "final_val_accuracy": 0.9346330275229358,
+      "train_losses": [
+        0.5442961067058492,
+        0.3390407037917142
+      ],
+      "val_accuracies": [
+        0.9369266055045872,
+        0.9346330275229358
+      ],
+      "trainable_params": 788480,
+      "total_params": 355613696,
+      "trainable_percentage": 0.2217237437334247,
+      "batch_size_used": 4,
+      "failed": false
+    },
+    {
+      "rank": 4,
+      "target_modules": [
+        "c_attn"
+      ],
+      "config_name": "attention_only",
+      "best_val_accuracy": 0.9197247706422018,
+      "final_val_accuracy": 0.9197247706422018,
+      "train_losses": [
+        0.37772179960718955,
+        0.2960092046651232
+      ],
+      "val_accuracies": [
+        0.9185779816513762,
+        0.9197247706422018
+      ],
+      "trainable_params": 395264,
+      "total_params": 355220480,
+      "trainable_percentage": 0.11127286354660632,
+      "batch_size_used": 8,
+      "failed": false
+    },
+    {
+      "rank": 4,
+      "target_modules": [
+        "c_proj",
+        "c_fc"
+      ],
+      "config_name": "ffn_only",
+      "best_val_accuracy": 0.9243119266055045,
+      "final_val_accuracy": 0.9231651376146789,
+      "train_losses": [
+        0.5184383959852226,
+        0.36977226454217615
+      ],
+      "val_accuracies": [
+        0.9243119266055045,
+        0.9231651376146789
+      ],
+      "trainable_params": 1181696,
+      "total_params": 356006912,
+      "trainable_percentage": 0.3319306339760055,
+      "batch_size_used": 4,
+      "failed": false
+    },
+    {
+      "rank": 4,
+      "target_modules": [
+        "c_attn",
+        "c_proj",
+        "c_fc"
+      ],
+      "config_name": "both",
+      "best_val_accuracy": 0.9403669724770642,
+      "final_val_accuracy": 0.9403669724770642,
+      "train_losses": [
+        0.46537535528181845,
+        0.34903341807668503
+      ],
+      "val_accuracies": [
+        0.9277522935779816,
+        0.9403669724770642
+      ],
+      "trainable_params": 1574912,
+      "total_params": 356400128,
+      "trainable_percentage": 0.44189434185612864,
+      "batch_size_used": 4,
+      "failed": false
+    },
+    {
+      "rank": 8,
+      "target_modules": [
+        "c_attn"
+      ],
+      "config_name": "attention_only",
+      "best_val_accuracy": 0.9288990825688074,
+      "final_val_accuracy": 0.9288990825688074,
+      "train_losses": [
+        0.3650636818882035,
+        0.26978401181432066
+      ],
+      "val_accuracies": [
+        0.9231651376146789,
+        0.9288990825688074
+      ],
+      "trainable_params": 788480,
+      "total_params": 355613696,
+      "trainable_percentage": 0.2217237437334247,
+      "batch_size_used": 8,
+      "failed": false
+    },
+    {
+      "rank": 8,
+      "target_modules": [
+        "c_proj",
+        "c_fc"
+      ],
+      "config_name": "ffn_only",
+      "best_val_accuracy": 0.9334862385321101,
+      "final_val_accuracy": 0.9254587155963303,
+      "train_losses": [
+        0.5948068746784074,
+        0.29558420202082364
+      ],
+      "val_accuracies": [
+        0.9334862385321101,
+        0.9254587155963303
+      ],
+      "trainable_params": 2361344,
+      "total_params": 357186560,
+      "trainable_percentage": 0.6610954230752691,
+      "batch_size_used": 4,
+      "failed": false
+    },
+    {
+      "rank": 8,
+      "target_modules": [
+        "c_attn",
+        "c_proj",
+        "c_fc"
+      ],
+      "config_name": "both",
+      "best_val_accuracy": 0.9380733944954128,
+      "final_val_accuracy": 0.9380733944954128,
+      "train_losses": [
+        0.49502547233587174,
+        0.33037400043626153
+      ],
+      "val_accuracies": [
+        0.9277522935779816,
+        0.9380733944954128
+      ],
+      "trainable_params": 3147776,
+      "total_params": 357972992,
+      "trainable_percentage": 0.8793333771951153,
+      "batch_size_used": 4,
+      "failed": false
+    },
+    {
+      "rank": 16,
+      "target_modules": [
+        "c_attn"
+      ],
+      "config_name": "attention_only",
+      "best_val_accuracy": 0.926605504587156,
+      "final_val_accuracy": 0.926605504587156,
+      "train_losses": [
+        0.38985684507772783,
+        0.28727441318847124
+      ],
+      "val_accuracies": [
+        0.9185779816513762,
+        0.926605504587156
+      ],
+      "trainable_params": 1574912,
+      "total_params": 356400128,
+      "trainable_percentage": 0.44189434185612864,
+      "batch_size_used": 8,
+      "failed": false
+    },
+    {
+      "rank": 16,
+      "target_modules": [
+        "c_attn"
+      ],
+      "config_name": "attention_only",
+      "best_val_accuracy": 0.9288990825688074,
+      "final_val_accuracy": 0.9288990825688074,
+      "train_losses": [
+        0.38400659265446824,
+        0.2846402831926411
+      ],
+      "val_accuracies": [
+        0.9243119266055045,
+        0.9288990825688074
+      ],
+      "trainable_params": 1574912,
+      "total_params": 356400128,
+      "trainable_percentage": 0.44189434185612864,
+      "batch_size_used": 8,
+      "failed": false
+    },
+    {
+      "rank": 16,
+      "target_modules": [
+        "c_proj",
+        "c_fc"
+      ],
+      "config_name": "ffn_only",
+      "best_val_accuracy": 0.9369266055045872,
+      "final_val_accuracy": 0.9369266055045872,
+      "train_losses": [
+        0.45347227888400693,
+        0.32260790129666295
+      ],
+      "val_accuracies": [
+        0.9311926605504587,
+        0.9369266055045872
+      ],
+      "trainable_params": 4720640,
+      "total_params": 359545856,
+      "trainable_percentage": 1.312945183826566,
+      "batch_size_used": 4,
+      "failed": false
+    },
+    {
+      "rank": 16,
+      "target_modules": [
+        "c_attn",
+        "c_proj",
+        "c_fc"
+      ],
+      "config_name": "both",
+      "best_val_accuracy": 0.9369266055045872,
+      "final_val_accuracy": 0.9369266055045872,
+      "train_losses": [
+        0.5340112211101155,
+        0.31952825990055594
+      ],
+      "val_accuracies": [
+        0.9220183486238532,
+        0.9369266055045872
+      ],
+      "trainable_params": 6293504,
+      "total_params": 361118720,
+      "trainable_percentage": 1.742779770597326,
+      "batch_size_used": 4,
+      "failed": false
+    }
+  ],
+  "by_rank": {
+    "mean": {
+      "1": 0.9315749235474007,
+      "2": 0.9334862385321102,
+      "4": 0.9281345565749235,
+      "8": 0.9334862385321102,
+      "16": 0.9323394495412844
+    },
+    "std": {
+      "1": 0.00477446330152789,
+      "2": 0.004998737320574239,
+      "4": 0.010839026665717058,
+      "8": 0.004587155963302697,
+      "16": 0.005378917155760842
+    },
+    "min": {
+      "1": 0.9277522935779816,
+      "2": 0.9277522935779816,
+      "4": 0.9197247706422018,
+      "8": 0.9288990825688074,
+      "16": 0.926605504587156
+    },
+    "max": {
+      "1": 0.9369266055045872,
+      "2": 0.9369266055045872,
+      "4": 0.9403669724770642,
+      "8": 0.9380733944954128,
+      "16": 0.9369266055045872
+    }
+  },
+  "by_position": {
+    "mean": {
+      "attention_only": 0.926605504587156,
+      "both": 0.9378440366972477,
+      "ffn_only": 0.9321100917431192
+    },
+    "std": {
+      "attention_only": 0.0034783832312163406,
+      "both": 0.001495229909450157,
+      "ffn_only": 0.005089986472745924
+    },
+    "min": {
+      "attention_only": 0.9197247706422018,
+      "both": 0.9369266055045872,
+      "ffn_only": 0.9243119266055045
+    },
+    "max": {
+      "attention_only": 0.9288990825688074,
+      "both": 0.9403669724770642,
+      "ffn_only": 0.9369266055045872
+    }
+  }
+}

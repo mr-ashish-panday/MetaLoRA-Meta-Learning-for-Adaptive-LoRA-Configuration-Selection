@@ -1,0 +1,21 @@
+{
+  "train_losses": [
+    0.4141220001478783,
+    0.2929488066050244,
+    0.2836093762765781
+  ],
+  "val_accuracies": [
+    0.9254587155963303,
+    0.9334862385321101,
+    0.9346330275229358
+  ],
+  "best_val_accuracy": 0.9346330275229358,
+  "config": {
+    "model_name": "gpt2-medium",
+    "lora_rank": 8,
+    "batch_size": 8,
+    "learning_rate": 5e-05,
+    "num_epochs": 3,
+    "max_length": 256
+  }
+}
