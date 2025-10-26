@@ -3,6 +3,12 @@ AdaptiveQuantLoRA/
 models/
 metalora_env/
 
+# Exclude large model checkpoint files
+*.pt
+*.bin
+*.safetensors
+*.pth
+
 # Python
 __pycache__/
 *.py[cod]
