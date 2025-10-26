@@ -1,0 +1,256 @@
+{
+  "timestamp": "2025-09-13T17:25:38.540535",
+  "config": {
+    "base_model": "gpt2-medium",
+    "test_tasks": [
+      [
+        "glue",
+        "cola"
+      ],
+      [
+        "glue",
+        "mrpc"
+      ],
+      [
+        "glue",
+        "stsb"
+      ],
+      [
+        "glue",
+        "qqp"
+      ]
+    ],
+    "train_samples": 1000
+  },
+  "results": [
+    {
+      "task_name": "glue/cola",
+      "task_features": {
+        "dataset_size": 100,
+        "avg_length": 11.89,
+        "std_length": 4.738976682787119,
+        "vocab_diversity": 0.9643392189035446,
+        "num_classes": 1,
+        "label_entropy": -1.4426951595367387e-09
+      },
+      "predicted_config": {
+        "rank": 8,
+        "target_modules": "both",
+        "alpha": 16,
+        "dropout": 0.1,
+        "confidence": 0.06466447561979294
+      },
+      "predicted_performance": {
+        "eval_loss": 0.6836515665054321,
+        "eval_accuracy": 0.695,
+        "eval_f1": 0.5699410029498525,
+        "eval_runtime": 7.0314,
+        "eval_samples_per_second": 28.444,
+        "eval_steps_per_second": 14.222,
+        "epoch": 1.0
+      },
+      "baseline_performances": {
+        "random": {
+          "eval_loss": 999.0,
+          "eval_accuracy": 0.0,
+          "eval_pearson": 0.0
+        },
+        "fixed_low": {
+          "eval_loss": 1.3154089450836182,
+          "eval_accuracy": 0.695,
+          "eval_f1": 0.5699410029498525,
+          "eval_runtime": 5.091,
+          "eval_samples_per_second": 39.285,
+          "eval_steps_per_second": 19.642,
+          "epoch": 1.0
+        },
+        "fixed_high": {
+          "eval_loss": 1.1359647512435913,
+          "eval_accuracy": 0.695,
+          "eval_f1": 0.5699410029498525,
+          "eval_runtime": 5.3447,
+          "eval_samples_per_second": 37.42,
+          "eval_steps_per_second": 18.71,
+          "epoch": 1.0
+        }
+      },
+      "training_times": {
+        "predicted": 95.58666253089905,
+        "random": 0,
+        "fixed_low": 79.4034194946289,
+        "fixed_high": 91.21924877166748
+      }
+    },
+    {
+      "task_name": "glue/mrpc",
+      "task_features": {
+        "dataset_size": 100,
+        "avg_length": 54.59,
+        "std_length": 11.289902568224406,
+        "vocab_diversity": 0.5904264325121242,
+        "num_classes": 1,
+        "label_entropy": -1.4426951595367387e-09
+      },
+      "predicted_config": {
+        "rank": 8,
+        "target_modules": "both",
+        "alpha": 16,
+        "dropout": 0.1,
+        "confidence": 0.06469663232564926
+      },
+      "predicted_performance": {
+        "eval_loss": 0.7931815981864929,
+        "eval_accuracy": 0.725,
+        "eval_f1": 0.6961000862812771,
+        "eval_runtime": 5.3087,
+        "eval_samples_per_second": 37.674,
+        "eval_steps_per_second": 18.837,
+        "epoch": 1.0
+      },
+      "baseline_performances": {
+        "random": {
+          "eval_loss": 999.0,
+          "eval_accuracy": 0.0,
+          "eval_pearson": 0.0
+        },
+        "fixed_low": {
+          "eval_loss": 0.6208469271659851,
+          "eval_accuracy": 0.69,
+          "eval_f1": 0.5807040464525494,
+          "eval_runtime": 5.761,
+          "eval_samples_per_second": 34.716,
+          "eval_steps_per_second": 17.358,
+          "epoch": 1.0
+        },
+        "fixed_high": {
+          "eval_loss": 0.7931815981864929,
+          "eval_accuracy": 0.725,
+          "eval_f1": 0.6961000862812771,
+          "eval_runtime": 6.5582,
+          "eval_samples_per_second": 30.496,
+          "eval_steps_per_second": 15.248,
+          "epoch": 1.0
+        }
+      },
+      "training_times": {
+        "predicted": 90.143874168396,
+        "random": 0,
+        "fixed_low": 87.23576998710632,
+        "fixed_high": 97.85074758529663
+      }
+    },
+    {
+      "task_name": "glue/stsb",
+      "task_features": {
+        "dataset_size": 100,
+        "avg_length": 26.86,
+        "std_length": 12.830448160528144,
+        "vocab_diversity": 0.6890498066233637,
+        "num_classes": 1,
+        "label_entropy": -1.4426951595367387e-09
+      },
+      "predicted_config": {
+        "rank": 8,
+        "target_modules": "both",
+        "alpha": 16,
+        "dropout": 0.1,
+        "confidence": 0.06464698910713196
+      },
+      "predicted_performance": {
+        "eval_loss": 1.512217402458191,
+        "eval_pearson": 0.5135443806648254,
+        "eval_runtime": 6.0028,
+        "eval_samples_per_second": 33.318,
+        "eval_steps_per_second": 16.659,
+        "epoch": 1.0
+      },
+      "baseline_performances": {
+        "random": {
+          "eval_loss": 999.0,
+          "eval_accuracy": 0.0,
+          "eval_pearson": 0.0
+        },
+        "fixed_low": {
+          "eval_loss": 1.4317375421524048,
+          "eval_pearson": 0.598696231842041,
+          "eval_runtime": 5.2165,
+          "eval_samples_per_second": 38.34,
+          "eval_steps_per_second": 19.17,
+          "epoch": 1.0
+        },
+        "fixed_high": {
+          "eval_loss": 1.512217402458191,
+          "eval_pearson": 0.5135443806648254,
+          "eval_runtime": 6.0347,
+          "eval_samples_per_second": 33.142,
+          "eval_steps_per_second": 16.571,
+          "epoch": 1.0
+        }
+      },
+      "training_times": {
+        "predicted": 86.04384994506836,
+        "random": 0,
+        "fixed_low": 74.48426461219788,
+        "fixed_high": 99.98977541923523
+      }
+    },
+    {
+      "task_name": "glue/qqp",
+      "task_features": {
+        "dataset_size": 100,
+        "avg_length": 30.18,
+        "std_length": 12.13868197128502,
+        "vocab_diversity": 0.7008806596436723,
+        "num_classes": 1,
+        "label_entropy": -1.4426951595367387e-09
+      },
+      "predicted_config": {
+        "rank": 8,
+        "target_modules": "both",
+        "alpha": 16,
+        "dropout": 0.1,
+        "confidence": 0.06465038657188416
+      },
+      "predicted_performance": {
+        "eval_loss": 0.5483618378639221,
+        "eval_accuracy": 0.74,
+        "eval_f1": 0.7453768382352942,
+        "eval_runtime": 5.3909,
+        "eval_samples_per_second": 37.099,
+        "eval_steps_per_second": 18.55,
+        "epoch": 1.0
+      },
+      "baseline_performances": {
+        "random": {
+          "eval_loss": 999.0,
+          "eval_accuracy": 0.0,
+          "eval_pearson": 0.0
+        },
+        "fixed_low": {
+          "eval_loss": 0.6742009520530701,
+          "eval_accuracy": 0.69,
+          "eval_f1": 0.7032266666666667,
+          "eval_runtime": 5.4318,
+          "eval_samples_per_second": 36.82,
+          "eval_steps_per_second": 18.41,
+          "epoch": 1.0
+        },
+        "fixed_high": {
+          "eval_loss": 0.5483618378639221,
+          "eval_accuracy": 0.74,
+          "eval_f1": 0.7453768382352942,
+          "eval_runtime": 6.6869,
+          "eval_samples_per_second": 29.909,
+          "eval_steps_per_second": 14.955,
+          "epoch": 1.0
+        }
+      },
+      "training_times": {
+        "predicted": 85.87670588493347,
+        "random": 0,
+        "fixed_low": 78.87363910675049,
+        "fixed_high": 100.99040055274963
+      }
+    }
+  ]
+}

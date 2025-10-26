@@ -1,0 +1,23 @@
+{
+  "experiment_name": "phase3_task_encoder_20250913_145503",
+  "task_list": [
+    "sst2",
+    "mnli",
+    "qnli",
+    "rte"
+  ],
+  "embedding_dim": 256,
+  "num_folds": 4,
+  "embeddings_shape": [
+    4,
+    256
+  ],
+  "feature_names": [
+    "avg_length",
+    "dataset_size",
+    "label_entropy",
+    "num_classes",
+    "std_length",
+    "vocab_diversity"
+  ]
+}

@@ -1,16 +1,15 @@
-__pycache__/
-*.pyc
-*.pkl
+# Exclude specific directories
+AdaptiveQuantLoRA/
+models/
 metalora_env/
-data/
-outputs/
-phase2_sensitivity.csv
-phase3_outputs/
-phase4_outputs/
-phase5_outputs/
-phase6_outputs/
-phase7_outputs/
-wandb/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Other
 .DS_Store
-*.png
-*.csv
+*.swp
